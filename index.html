@@ -47,7 +47,6 @@ for (let i = 0; i < buttonsDisplay.length; i++) {
         }
         else if (buttonText === "=") {
             try {
-                // Replace division and multiplication symbols with valid JS operators for evaluation
                 let expression = screenDisplay.value.replace(/÷/g, "/").replace(/×/g, "*");
                 screenDisplay.value = eval(expression);
             } catch (error) {
